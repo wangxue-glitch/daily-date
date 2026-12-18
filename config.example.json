@@ -1,0 +1,6 @@
+{
+  "root": "C:/Users/你的用户名/Desktop/网关日报",
+  "settle_dir": "C:/Users/你的用户名/Desktop/对账重要文件/对账结果汇总",
+  "superset_query": "C:/Users/你的用户名/.cursor/skills/query-superset/scripts/superset_query.py",
+  "_comment": "复制本文件为 config.local.json 后按本机路径修改。不要把 config.local.json 提交到 Git。"
+}

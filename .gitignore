@@ -1,0 +1,18 @@
+# 本机路径/密钥（勿提交）
+config.local.json
+.env
+*.local.json
+
+# 运行产物（含业务数据，默认不入库；若要备份历史页可自行去掉）
+days/
+weeks/
+index.html
+__pycache__/
+*.pyc
+.Python
+
+# 查询结果与会话（若本地跑了 deps 测试）
+*.csv
+!deps/**/*.md
+.DS_Store
+Thumbs.db

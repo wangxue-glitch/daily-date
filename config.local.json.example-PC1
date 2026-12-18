@@ -1,0 +1,6 @@
+{
+  "root": "C:/Users/wangxue/Desktop/网关日报",
+  "settle_dir": "C:/Users/wangxue/Desktop/对账重要文件/对账结果汇总",
+  "superset_query": "deps/query-superset/scripts/superset_query.py",
+  "_note": "这是本机示例，请复制为 config.local.json；本文件可删。另一台电脑改用户名与路径。"
+}
